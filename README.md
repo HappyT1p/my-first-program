@@ -9,7 +9,8 @@
 A retro Android clicker game inspired by 1980s arcade aesthetics, featuring a pastel color palette and custom 8-bit pixel art.
 
 ### 📲 Download & Install (Android)
-👉 **[Download Pizza Clicker 80s v1.0 (APK)](https://github.com)**
+👉 **[Download Pizza Clicker 80s v1.0 (APK)](https://github.com/ermolaevandrew8-gif/my-first-program/releases/latest/download/app-release.apk
+)**
 
 1. Tap the download link above to get **`app-release.apk`**.
 2. Open the downloaded file on your Android device and allow installation from unknown sources if prompted.
